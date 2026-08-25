@@ -1,0 +1,15 @@
+<launch>
+    <!-- Launch Ximea camera -->
+    <include file="$(find-pkg-share ximea_ros_cam)/launch/example_cam.launch">
+    </include>
+    
+    <!-- Launch USB camera -->
+    <include file="$(find-pkg-share usb_camera_driver)/launch/usb_camera_node.launch.py" />
+    
+    <!-- Launch RealSense camera with parameters -->
+    <include file="$(find-pkg-share realsense2_camera)/launch/rs_launch.py">
+        <arg name="color_width" value="1920" />
+        <arg name="color_height" value="1080" />
+        <arg name="color_fps" value="30" />
+    </include>
+</launch>

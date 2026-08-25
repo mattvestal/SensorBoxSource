@@ -1,0 +1,13 @@
+# ROS 2 build and runtime artifacts
+/build/
+/install/
+/log/
+
+# Recorded sensor data
+/bags/
+/rosbag2_*/
+*.db3
+*.mcap
+
+# Local editor settings
+/.vscode/

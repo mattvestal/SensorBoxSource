@@ -1,0 +1,58 @@
+<launch>
+
+    <node pkg="ximea_ros_cam" exec="ximea_ros_cam_node" name="ximea_cam" namespace="ximea_ms">
+        <param name="serial_no" value="'33170361'" />
+        <param name="cam_name" value="ximea_cam" />
+        <param name="calib_file" value="" />
+        <param name="frame_id" value="'0'" />
+        <param name="num_cams_in_bus" value="1" />
+        <param name="bw_safetyratio" value="1.0" />
+        <param name="publish_xi_image_info" value="true"/>
+        <param name="poll_time" value="2"/>
+        <param name="poll_time_frame" value="0.01"/>
+
+        <!-- General -->
+        <param name="image_directory" value="/home/dev/" />
+        <param name="save_disk" value="false" />
+        <param name="calib_mode" value="false" />
+
+        <!-- Diagnostics -->
+        <param name="enable_diagnostics" value="true" />
+        <param name="data_age_max" value="0.1" />
+        <param name="pub_frequency" value="30.0" />
+        <param name="pub_frequency_tolerance" value="1.0" />
+
+        <!-- Image Transport -->
+        <param name="image_transport_compressed_format" value="png" />
+        <param name="image_transport_compressed_jpeg_quality" value="100" />
+        <param name="image_transport_compressed_png_level" value="5" />
+
+        <!-- Camera -->
+        <param name="format" value="XI_RAW16" />
+        <param name="cam_trigger_mode" value="0" />
+        <param name="hw_trigger_edge" value="0" />
+        <param name="frame_rate_control" value="true" />
+        <param name="frame_rate_set" value="15" />
+        <param name="img_capture_timeout" value="1000" />
+
+        <!-- Exposure -->
+        <param name="auto_exposure" value="false" />
+        <param name="exposure_time" value="3000" />
+        <param name="manual_gain" value="3.0" />
+        <param name="auto_exposure_priority" value="0.7" />
+        <param name="auto_time_limit" value="30000" />
+        <param name="auto_gain_limit" value="3.0" />
+
+        <!-- White Balance -->
+        <param name="white_balance_mode" value="2" />
+        <param name="white_balance_coef_red" value="3.0" />
+        <param name="white_balance_coef_green" value="0.0" />
+        <param name="white_balance_coef_blue" value="4.0" />
+
+        <!-- ROI -->
+        <param name="roi_left" value="0" />
+        <param name="roi_top" value="0" />
+        <param name="roi_width" value="2048" />
+        <param name="roi_height" value="1088" />
+    </node>
+</launch>

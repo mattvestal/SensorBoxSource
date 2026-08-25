@@ -1,0 +1,4 @@
+ros2 launch ximea_ros_cam example_cam.launch & ros2 launch usb_camera_driver usb_camera_node.launch.py  & ros2 launch realsense2_camera rs_launch.py color_width:=1920 color_height:=1080 color_fps:=30
+
+
+
